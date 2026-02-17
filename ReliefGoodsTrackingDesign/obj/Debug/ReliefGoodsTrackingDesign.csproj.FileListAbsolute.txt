@@ -1,0 +1,10 @@
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\bin\Debug\ReliefGoodsTrackingDesign.exe.config
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\bin\Debug\ReliefGoodsTrackingDesign.exe
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\bin\Debug\ReliefGoodsTrackingDesign.pdb
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\obj\Debug\ReliefGoodsTrackingDesign.csproj.AssemblyReference.cache
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\obj\Debug\ReliefGoodsTrackingDesign.Form1.resources
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\obj\Debug\ReliefGoodsTrackingDesign.Properties.Resources.resources
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\obj\Debug\ReliefGoodsTrackingDesign.csproj.GenerateResource.cache
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\obj\Debug\ReliefGoodsTrackingDesign.csproj.CoreCompileInputs.cache
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\obj\Debug\ReliefGoodsTrackingDesign.exe
+C:\Users\Allan\source\repos\ReliefGoodsTrackingDesign\ReliefGoodsTrackingDesign\obj\Debug\ReliefGoodsTrackingDesign.pdb
